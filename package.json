@@ -1,0 +1,49 @@
+{
+  "name": "payper-ai",
+  "version": "0.1.0",
+  "description": "Vercel AI SDK tools that let any agent rent GPUs and pay per second in USDG over x402 on Robinhood Chain.",
+  "keywords": [
+    "vercel-ai-sdk",
+    "ai-sdk",
+    "ai",
+    "tools",
+    "x402",
+    "ai-agents",
+    "gpu",
+    "robinhood-chain",
+    "usdg",
+    "payments",
+    "agentic"
+  ],
+  "homepage": "https://payperlabs.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/payperlabs/payper-ai.git"
+  },
+  "bugs": {
+    "url": "https://github.com/payperlabs/payper-ai/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "peerDependencies": {
+    "ai": "^7.0.26"
+  },
+  "dependencies": {
+    "viem": "^2.55.1",
+    "zod": "^3.25.76"
+  }
+}
